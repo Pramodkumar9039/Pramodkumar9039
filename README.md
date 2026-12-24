@@ -92,14 +92,24 @@
 
 
 <!-- ═══════════════════════════════════════════════ -->
-<!--               GITHUB ANALYTICS                 -->
+<!--                 GITHUB ANALYTICS                -->
 <!-- ═══════════════════════════════════════════════ -->
 
 <h2 align="center">03. &nbsp; GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com?user=Pramodkumar9039&theme=transparent&hide_border=true&background=0D1117&ring=7B42F6&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&dates=8B949E" alt="GitHub Contribution Streak" />
+  <img
+    width="85%"
+    src="https://streak-stats.demolab.com?user=Pramodkumar9039&theme=transparent&hide_border=true&background=0D1117&ring=7B42F6&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&dates=8B949E"
+    alt="GitHub Contribution Streak"
+  />
 </p>
+
+<!-- Section Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:2563EB,100:7B42F6&height=2&section=header" width="75%" alt="Section divider" />
+</p>
+
 
 <!-- Section Divider -->
 <!-- <p align="center">
